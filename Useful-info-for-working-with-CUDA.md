@@ -6,4 +6,6 @@ CUDA Deep Neural Network library (cuDNN) is a GPU-accelerated library of primiti
 https://developer.nvidia.com/cudnn
 
 archived: 
-NVIDIA cuDNN https://developer.nvidia.com/rdp/cudnn-archive
+NVIDIA cuDNN https://developer.nvidia.com/rdp/cudnn-archive.
+
+Document on cuDNN: https://docs.nvidia.com/deeplearning/cudnn/latest/
