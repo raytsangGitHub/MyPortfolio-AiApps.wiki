@@ -22,3 +22,9 @@
    * C++
    * JavaScript (browser
    * Mobile (via TensorFlow Lite/ONNX Runtime Mobile)
+## Inference in Production Apps (C#, Java, C++, etc.)
+* Developers integrate the trained model into:
+   1. Desktop apps (e.g., ML.NET or ONNX Runtime in C#)
+   1. Web APIs (C# or Node.js)
+   1. Mobile apps (TensorFlow Lite)
+* GPU acceleration is used only at inference time, not training
