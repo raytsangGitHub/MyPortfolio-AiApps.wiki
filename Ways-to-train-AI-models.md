@@ -6,4 +6,7 @@
     1. The cuDNN:
     
 
-2. Create and train you own AI model. 
+2. Create and train you own AI model in Python. 
+* Most AI frameworks (e.g., TensorFlow, PyTorch, scikit-learn) are written in and for Python
+* Access to cutting-edge research, pre-trained models, libraries
+* GPU training support is mature and robust (CUDA, cuDNN integrated)
