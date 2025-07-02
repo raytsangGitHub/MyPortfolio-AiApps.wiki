@@ -5,7 +5,6 @@
     1. The Cuda SDK:
     1. The cuDNN:
     
-
 ### 2. Train and Develop Models in Python
 * Most AI frameworks (e.g., TensorFlow, PyTorch, scikit-learn) are written in and for Python
 * Access to cutting-edge research, pre-trained models, libraries
