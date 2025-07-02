@@ -14,3 +14,11 @@
 ### Typical Workflow:
 * Data scientists train models in Python using powerful tools and GPUs (e.g., on cloud or workstation)
 * Save/export the model in ONNX, TensorFlow, or PyTorch format
+
+## Deploy Models Using ONNX or TensorFlow Lite (in other languages)
+* ONNX = interoperability format: once the model is trained (usually in Python), it can be used anywhere
+* Used for inference only in:
+> C#
+C++
+JavaScript (browser
+> Mobile(via TensorFlow Lite/ONNX Runtime Mobile)
