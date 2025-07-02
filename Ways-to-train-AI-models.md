@@ -18,7 +18,7 @@
 ## Deploy Models Using ONNX or TensorFlow Lite (in other languages)
 * ONNX = interoperability format: once the model is trained (usually in Python), it can be used anywhere
 * Used for inference only in:
-> C#
-C++
-JavaScript (browser
-> Mobile(via TensorFlow Lite/ONNX Runtime Mobile)
+   * C#
+   * C++
+   * JavaScript (browser
+   * Mobile (via TensorFlow Lite/ONNX Runtime Mobile)
