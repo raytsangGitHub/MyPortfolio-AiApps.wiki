@@ -1,9 +1,9 @@
 # There are two approaches to train an AI model:
 ### 1. use an existing pre-trained ONNX model
    * Prerequisites: 
-    1. The pre-trained model: ONNX model zoo.
-    1. The Cuda SDK:
-    1. The cuDNN:
+     1. The pre-trained model: ONNX model zoo.
+     1. The Cuda SDK:
+     1. The cuDNN:
     
 ### 2. Train and Develop Models in Python
 * Most AI frameworks (e.g., TensorFlow, PyTorch, scikit-learn) are written in and for Python
